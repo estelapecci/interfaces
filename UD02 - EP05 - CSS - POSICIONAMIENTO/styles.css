@@ -1,0 +1,51 @@
+body {
+  margin: 2rem;
+  font-size: 2rem;
+  font-family: sans-serif;
+  background-color: black;
+  height: 300vh;
+}
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  color: white;
+}
+
+div {
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.261);
+  border-radius: 5px;
+}
+
+.static, .relative, .absolute, .fixed {
+  padding: 1rem;
+}
+
+.parent {
+  position: relative;
+  background-color: #555555;
+}
+
+.static {
+  position: static;
+  background-color: gray;
+}
+
+.relative {
+  position: relative;
+  right: 10px;
+  bottom: 10px;
+  background-color: blue;
+}
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  background-color: red;
+}
+
+.fixed {
+  position: fixed;
+  top: 75%;
+  background-color: green;
+}

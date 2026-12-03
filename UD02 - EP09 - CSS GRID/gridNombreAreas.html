@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Areas</title>
+  <style>
+    body {
+      margin: 30px;
+      font-family: "Times New Roman", serif;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-columns: 1fr 2.5fr;
+      grid-template-rows: 80px 35px 180px 60px;
+      grid-template-areas:
+        "header header"
+        "nav nav"
+        "sidebar area_articulo"
+        "advertising footer";
+      gap: 17px;
+      width: 95%;
+      max-width: 830px;
+    }
+
+    .contenedor > div {
+      background-color: gray;
+      border: 3px solid tomato;
+      border-radius: 4px;
+      padding: 6px 8px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    .header        { grid-area: header; }
+    .nav           { grid-area: nav; }
+    .sidebar       { grid-area: sidebar; }
+    .area_articulo { grid-area: area_articulo; }
+    .advertising   { grid-area: advertising; }
+    .footer        { grid-area: footer; }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <div class="header">header</div>
+    <div class="nav">nav</div>
+    <div class="sidebar">Sidebar</div>
+    <div class="area_articulo">area_articulo</div>
+    <div class="advertising">advertising</div>
+    <div class="footer">footer</div>
+  </div>
+</body>
+</html>
